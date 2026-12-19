@@ -353,7 +353,7 @@ function showGallery(){
  input.oninput=update;update();dialog(t('gallery'),bar,grid);$('modal').classList.add('wide');input.focus();
 }
 // Al abrir y una vez al día, salvo que se apague en Configuración. Sin red o sin versión nueva, calla.
-async function checkUpdate(manual){
+async function checkUpdate(manual,note){
  if(isStore)return;
  if(!manual){
   if(state.updates===false||updateChecking)return; // una consulta a la vez: si no, la segunda vería el aviso de la primera y lo repetiría
@@ -361,8 +361,9 @@ async function checkUpdate(manual){
   if($('modal').open||tourBox||!state.tour){updatePending=true;return}
  }
  updatePending=false;updateChecking=true;
- let u;try{u=await invoke('check_update')}catch(e){if(manual)error(e);return}finally{updateChecking=false}
- if(!u){if(manual)message(t('upToDate'));return}
+ let u;try{u=await invoke('check_update')}catch(e){if(note)note.textContent='';if(manual)error(e);return}finally{updateChecking=false}
+ if(!u){if(note)note.textContent=t('upToDate');else if(manual)message(t('upToDate'));return}
+ if(note)note.textContent='';
  if(!manual&&($('modal').open||tourBox)){updatePending=true;return} // se abrió algo mientras se consultaba GitHub
  const go=u.portable
   ?button(t('download'),()=>invoke('open_link',{url:'https://github.com/kerfworks/wallpaper-align/releases/latest'}).then(()=>$('modal').close()).catch(error),'accent')
@@ -383,7 +384,8 @@ function settings(){
  const startup=el('label','row');startup.append(t('startup'),boot);
  const auto=el('input');auto.type='checkbox';auto.checked=state.updates!==false;auto.onchange=()=>{state.updates=auto.checked;save()};
  const updates=el('label','row');updates.append(t('updates'),auto);
- const updateControls=isStore?[]:[updates,button(t('checkNow'),()=>checkUpdate(true),'quiet','spark')];
+ const updateNote=el('p','note');updateNote.setAttribute('role','status');updateNote.style.textAlign='center';
+ const updateControls=isStore?[]:[updates,button(t('checkNow'),()=>{updateNote.textContent=t('loading');checkUpdate(true,updateNote)},'quiet','spark'),updateNote];
  dialog(t('settings'),row(t('language'),languages),startup,...updateControls,el('hr'),el('b','',t('theme')),tile,el('hr'),row(t('models'),mode),button(t('manageModels'),manageModels,'quiet','spark'),button(t('tutorial'),()=>{$('modal').close();startTour()},'quiet','info'));
 }
 async function manageModels(){
