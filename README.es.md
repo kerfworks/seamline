@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ui/logo.png" width="88" alt="Logo de Wallpaper Align">
+  <img src="store/logo.svg" width="88" alt="Logo de Wallpaper Align">
 </p>
 
 <h1 align="center">Wallpaper Align</h1>
