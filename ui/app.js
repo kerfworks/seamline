@@ -95,7 +95,10 @@ function askClose(){
 }
 const baseRotation=()=>({on:false,mode:'interval',dest:'',day:'',night:'',dayAt:'07:00',nightAt:'19:00',last:'',at:0,slot:''});
 function message(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3900)}
-function error(e){console.error(e);if($('modal').open){const p=el('p','warning',String(e));$('content').append(p)}else message(String(e))}
+// El backend responde en español; aquí se traduce lo que la persona puede ver y lo demás va como detalle.
+const backendErrors=[[/^Archivo ausente$/,'errMissing'],[/^No se pudo enviar a la papelera \((.+)\)$/,'errTrash'],[/^El archivo ya existe\.$/,'errExists'],[/^Elige otro nombre PNG\.$/,'errPngName'],[/^Cambió la disposición de las pantallas\. Vuelve a abrir/,'errReopen'],[/^Cambió la disposición de las pantallas$/,'displaysChanged'],[/^Ocupado$/,'errBusy'],[/^La salida supera 144 MP\.$/,'errTooBig'],[/^Error de IA$/,'errAI'],[/^No se pudo cargar el modelo (.+)\.$/,'errModelLoad'],[/^El modelo no devolvió resultado\.$/,'errAI'],[/^El modelo solo amplía ×(\d+)\.$/,'errScale'],[/^La versión portable se actualiza/,'errPortableUpdate'],[/^Las actualizaciones las gestiona Microsoft Store$/,'errStoreUpdate'],[/^Inicio automático bloqueado/,'errStartupPolicy'],[/^No se pudo activar el inicio automático\.$/,'errStartup'],[/^No hay pantallas$/,'errNoScreens'],[/^Formato inválido$/,'errFormat']];
+const errorText=e=>{const s=String(e);for(const[r,k]of backendErrors){const m=s.match(r);if(m)return t(k).replace('{v}',m[1]??'')}return t('errGeneric').replace('{v}',s)};
+function error(e){console.error(e);const s=errorText(e);if($('modal').open){const p=el('p','warning',s);$('content').append(p)}else message(s)}
 window.addEventListener('unhandledrejection',e=>error(e.reason));
 function theme(){
  const [bg,a,b,ink,txt]=themes[state.theme];

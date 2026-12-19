@@ -57,5 +57,8 @@ try {
     $zip="$out\WallpaperAlign-$version$tag-portable.zip";if(Test-Path $zip){Remove-Item $zip}
     Compress-Archive "$tmp\Wallpaper Align" $zip
     Remove-Item $tmp -Recurse -Force
+    # Sumas para comprobar las descargas (formato de sha256sum, dos espacios).
+    $sums=foreach($f in $setupName,(Split-Path $zip -Leaf)){(Get-FileHash "$out\$f" -Algorithm SHA256).Hash.ToLower()+'  '+$f}
+    [IO.File]::WriteAllText("$out\SHA256SUMS.txt",($sums -join "`n")+"`n")
     Get-ChildItem $out|Select-Object Name,@{n='MB';e={[math]::Round($_.Length/1MB,1)}}|Format-Table|Out-String
 } finally { Pop-Location }
