@@ -1,7 +1,7 @@
 {
-  "title": "Wallpaper Align",
+  "title": "Lintel: Wallpaper Align",
   "shortDescription": "Jedna tapeta na monitorach o różnych rozmiarach i wysokościach, równo dopasowana na styku.",
-  "description": "Tryb Rozpięcie w systemie Windows rozkłada jeden obraz na siatce pikseli twojego pulpitu. Gdy monitory mają różne rozmiary, rozdzielczości lub skalowanie albo stoją na różnej wysokości, obraz przeskakuje na styku: linie się łamią, a obiekty zmieniają rozmiar przy przejściu z jednego ekranu na drugi.\n\nWallpaper Align umieszcza obraz w rzeczywistej przestrzeni. Powiedz raz, jak ekrany stoją na biurku, a każda tapeta będzie równo przebiegać przez wszystkie.\n\nSkalibruj każdy ekran, ustawiając przesunięcie wysokości i ramkę, i dopasuj jasność, nasycenie, temperaturę i odcień, aby oba panele wyglądały tak samo. Rozpnij jeden obraz na wszystkich monitorach albo ustaw osobny dla każdego. Małe obrazy można powiększyć lokalną AI, która działa na twojej karcie graficznej, bez internetu. Prowadź bibliotekę ulubionych, zmieniaj je według interwału lub dnia i nocy i uruchamiaj aplikację z systemem Windows w zasobniku.\n\nBez konta, bez reklam, bez telemetrii: wszystko działa na twoim komputerze.\n\nWallpaper Align to darmowe oprogramowanie open source (GPL-3.0). Bezpłatna edycja jest dostępna na GitHub; kupując ją tutaj, dostajesz instalację jednym kliknięciem i automatyczne aktualizacje przez Microsoft Store oraz wspierasz jej rozwój.",
+  "description": "Tryb Rozpięcie w systemie Windows rozkłada jeden obraz na siatce pikseli twojego pulpitu. Gdy monitory mają różne rozmiary, rozdzielczości lub skalowanie albo stoją na różnej wysokości, obraz przeskakuje na styku: linie się łamią, a obiekty zmieniają rozmiar przy przejściu z jednego ekranu na drugi.\n\nLintel umieszcza obraz w rzeczywistej przestrzeni. Powiedz raz, jak ekrany stoją na biurku, a każda tapeta będzie równo przebiegać przez wszystkie.\n\nSkalibruj każdy ekran, ustawiając przesunięcie wysokości i ramkę, i dopasuj jasność, nasycenie, temperaturę i odcień, aby oba panele wyglądały tak samo. Rozpnij jeden obraz na wszystkich monitorach albo ustaw osobny dla każdego. Małe obrazy można powiększyć lokalną AI, która działa na twojej karcie graficznej, bez internetu. Prowadź bibliotekę ulubionych, zmieniaj je według interwału lub dnia i nocy i uruchamiaj aplikację z systemem Windows w zasobniku.\n\nBez konta, bez reklam, bez telemetrii: wszystko działa na twoim komputerze.\n\nLintel to darmowe oprogramowanie open source (GPL-3.0). Bezpłatna edycja jest dostępna na GitHub; kupując ją tutaj, dostajesz instalację jednym kliknięciem i automatyczne aktualizacje przez Microsoft Store oraz wspierasz jej rozwój.",
   "features": [
     "Jedna ciągła tapeta na monitorach o różnych rozmiarach, rozdzielczościach i wysokościach",
     "Kalibracja, która zostaje: przesunięcie wysokości i ramka dla każdego ekranu",
@@ -14,5 +14,13 @@
     "13 języków",
     "Bez konta, bez reklam, bez telemetrii"
   ],
-  "keywords": ["tapeta", "wiele monitorów", "dwa monitory", "tapeta na dwa ekrany", "tło pulpitu", "ultrawide", "powiększanie obrazu AI"]
+  "keywords": [
+    "tapeta",
+    "wiele monitorów",
+    "dwa monitory",
+    "tapeta na dwa ekrany",
+    "tło pulpitu",
+    "ultrawide",
+    "powiększanie obrazu AI"
+  ]
 }

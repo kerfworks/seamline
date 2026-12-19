@@ -1,7 +1,7 @@
 {
-  "title": "Wallpaper Align",
+  "title": "Lintel: Wallpaper Align",
   "shortDescription": "Un solo fondo en monitores de distinto tamaño y altura, alineado en la unión.",
-  "description": "El modo «Expandir» de Windows pone una imagen sobre la cuadrícula de píxeles del escritorio. Si tus monitores tienen distinto tamaño, resolución o escala, o están a distinta altura, la imagen salta en la unión: las líneas se cortan y los objetos cambian de tamaño de una pantalla a otra.\n\nWallpaper Align ubica la imagen en el espacio real. Le dices una vez cómo están tus pantallas sobre el escritorio y cada fondo queda alineado de punta a punta.\n\nCalibra cada pantalla con su diferencia de altura y su marco, y empareja brillo, saturación, calidez y tinte para que se vean iguales. Usa una imagen en todos los monitores o una distinta en cada uno. Las imágenes pequeñas se pueden agrandar con IA local que corre en tu tarjeta gráfica, sin conexión. Guarda tus favoritas, rótalas cada cierto tiempo o según el día y la noche, e inicia con Windows en la bandeja.\n\nSin cuenta, sin anuncios y sin telemetría: todo corre en tu PC.\n\nWallpaper Align es software libre y de código abierto (GPL-3.0). Hay una edición gratuita en GitHub; comprarla aquí te da instalación con un clic y actualizaciones automáticas desde Microsoft Store, y apoya su desarrollo.",
+  "description": "El modo «Expandir» de Windows pone una imagen sobre la cuadrícula de píxeles del escritorio. Si tus monitores tienen distinto tamaño, resolución o escala, o están a distinta altura, la imagen salta en la unión: las líneas se cortan y los objetos cambian de tamaño de una pantalla a otra.\n\nLintel ubica la imagen en el espacio real. Le dices una vez cómo están tus pantallas sobre el escritorio y cada fondo queda alineado de punta a punta.\n\nCalibra cada pantalla con su diferencia de altura y su marco, y empareja brillo, saturación, calidez y tinte para que se vean iguales. Usa una imagen en todos los monitores o una distinta en cada uno. Las imágenes pequeñas se pueden agrandar con IA local que corre en tu tarjeta gráfica, sin conexión. Guarda tus favoritas, rótalas cada cierto tiempo o según el día y la noche, e inicia con Windows en la bandeja.\n\nSin cuenta, sin anuncios y sin telemetría: todo corre en tu PC.\n\nLintel es software libre y de código abierto (GPL-3.0). Hay una edición gratuita en GitHub; comprarla aquí te da instalación con un clic y actualizaciones automáticas desde Microsoft Store, y apoya su desarrollo.",
   "features": [
     "Un fondo continuo en monitores de distinto tamaño, resolución y altura",
     "Calibración que se mantiene: diferencia de altura y marco por pantalla",
@@ -14,5 +14,13 @@
     "13 idiomas",
     "Sin cuenta, sin anuncios y sin telemetría"
   ],
-  "keywords": ["fondo de pantalla", "varios monitores", "dos monitores", "fondo expandido", "escritorio", "ultrawide", "IA"]
+  "keywords": [
+    "fondo de pantalla",
+    "varios monitores",
+    "dos monitores",
+    "fondo expandido",
+    "escritorio",
+    "ultrawide",
+    "IA"
+  ]
 }

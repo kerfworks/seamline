@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="store/logo.svg" width="88" alt="Logo de Wallpaper Align">
+  <img src="store/logo.svg" width="88" alt="Logo de Lintel">
 </p>
 
-<h1 align="center">Wallpaper Align</h1>
+<h1 align="center">Lintel: Wallpaper Align</h1>
 
 <p align="center">
   <b>Un fondo continuo en todas tus pantallas, alineado aunque no sean iguales.</b><br>
@@ -34,30 +34,30 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.jpg?v=2" alt="Un fondo continuo cruzando dos monitores de distinto tamaño y altura">
+  <img src="docs/images/hero.jpg?v=3" alt="Un fondo continuo cruzando dos monitores de distinto tamaño y altura">
 </p>
 
-## Por qué Wallpaper Align
+## Por qué Lintel
 
 El modo **Expandir** de Windows coloca la imagen sobre la grilla de píxeles del escritorio. Si tus monitores tienen distinto tamaño, resolución, escala o están a diferente altura en el escritorio, la foto se quiebra en el borde: las líneas saltan y los objetos cambian de tamaño de una pantalla a otra.
 
-Wallpaper Align ubica la imagen en **espacio físico real**. Indícale una sola vez cómo están puestos tus monitores sobre la mesa y cada fondo quedará alineado al cruzar de pantalla.
+Lintel ubica la imagen en **espacio físico real**. Indícale una sola vez cómo están puestos tus monitores sobre la mesa y cada fondo quedará alineado al cruzar de pantalla.
 
 <table>
   <tr>
     <td width="50%"><img src="docs/images/windows-span.jpg" alt="Modo Expandir de Windows: el puente se quiebra en la unión"></td>
-    <td width="50%"><img src="docs/images/wallpaper-align-span.jpg" alt="Wallpaper Align: el puente continúa recto entre ambas pantallas"></td>
+    <td width="50%"><img src="docs/images/wallpaper-align-span.jpg?v=3" alt="Lintel: el puente continúa recto entre ambas pantallas"></td>
   </tr>
   <tr>
     <td align="center">Windows «Expandir»</td>
-    <td align="center">Wallpaper Align</td>
+    <td align="center">Lintel</td>
   </tr>
 </table>
 
 ## Funciones
 
 <p align="center">
-  <img src="docs/images/app-studio.jpg?v=2" alt="Estudio de Wallpaper Align: una imagen cruzando un monitor 2560×1440 y otro 3840×2160 a distinta altura">
+  <img src="docs/images/app-studio.jpg?v=3" alt="Estudio de Lintel: una imagen cruzando un monitor 2560×1440 y otro 3840×2160 a distinta altura">
 </p>
 
 - **Extendido o por pantalla.** Cruza una imagen entre todos tus monitores o elige una distinta para cada uno.
@@ -70,7 +70,7 @@ Wallpaper Align ubica la imagen en **espacio físico real**. Indícale una sola 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/app-calibrate.jpg?v=2" alt="Calibrar pantallas: altura, marco y color por monitor"></td>
+    <td width="50%"><img src="docs/images/app-calibrate.jpg?v=3" alt="Calibrar pantallas: altura, marco y color por monitor"></td>
     <td width="50%"><img src="docs/images/enhance.jpg" alt="Ampliación estándar frente a la mejora con Nomos8kSC"></td>
   </tr>
   <tr>
@@ -89,7 +89,7 @@ Versión **3.0.0-beta.1** para Windows 10 y 11 (64 bits). Es una beta: todas las
 
 | Paquete | Ideal para | Tamaño |
 |---|---|---|
-| [**Instalador** · WallpaperAlign-3.0.0-beta.1-Setup.exe](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/WallpaperAlign-3.0.0-beta.1-Setup.exe) | Se instala solo para tu usuario, sin permisos de administrador. Crea acceso en el menú Inicio y guarda tu biblioteca en `Imágenes\Wallpaper Align`. | 102 MB |
+| [**Instalador** · WallpaperAlign-3.0.0-beta.1-Setup.exe](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/WallpaperAlign-3.0.0-beta.1-Setup.exe) | Se instala solo para tu usuario, sin permisos de administrador. Crea acceso en el menú Inicio y guarda tu biblioteca en `Imágenes\Lintel`. | 102 MB |
 | [**Portable** · WallpaperAlign-3.0.0-beta.1-portable.zip](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/WallpaperAlign-3.0.0-beta.1-portable.zip) | Descomprimir y usar. Imágenes, ajustes y modelos se quedan dentro de su carpeta. | 109 MB |
 
 Ambos incluyen el motor de IA y el recorrido inicial. Para comprobar una descarga, compárala con [SHA256SUMS.txt](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/SHA256SUMS.txt) usando `Get-FileHash <archivo>`.
@@ -99,10 +99,10 @@ Ambos incluyen el motor de IA y el recorrido inicial. Para comprobar una descarg
 ## Preguntas frecuentes
 
 **¿Necesita cuenta o conexión a internet?**
-No. Wallpaper Align funciona sin conexión y no tiene cuentas, anuncios ni rastreo. La única conexión que hace es buscar actualizaciones: una vez al abrir y otra cada 24 h lee el pequeño archivo `latest.json` de los lanzamientos de este repositorio, sin enviar datos tuyos ni de tu PC. Puedes desactivarlo en Configuración → Buscar actualizaciones.
+No. Lintel funciona sin conexión y no tiene cuentas, anuncios ni rastreo. La única conexión que hace es buscar actualizaciones: una vez al abrir y otra cada 24 h lee el pequeño archivo `latest.json` de los lanzamientos de este repositorio, sin enviar datos tuyos ni de tu PC. Puedes desactivarlo en Configuración → Buscar actualizaciones.
 
 **¿Cómo funcionan las actualizaciones?**
-La versión instalada se actualiza sola: cuando sale una versión nueva, Wallpaper Align te avisa, la descarga, verifica su firma y se reinicia. La versión portable solo te avisa que hay una nueva y abre la página de descargas; copia los archivos nuevos encima de tu carpeta y se conservan tus `Fondos` y `ajustes.json`.
+La versión instalada se actualiza sola: cuando sale una versión nueva, Lintel te avisa, la descarga, verifica su firma y se reinicia. La versión portable solo te avisa que hay una nueva y abre la página de descargas; copia los archivos nuevos encima de tu carpeta y se conservan tus `Fondos` y `ajustes.json`.
 
 **¿Se suben mis fotos para mejorarlas con IA?**
 No. Los modelos corren en tu propio PC. Nada sale de tu equipo.
@@ -111,11 +111,11 @@ No. Los modelos corren en tu propio PC. Nada sale de tu equipo.
 Solo cambia el fondo a través de la API oficial de Windows. Si la aplicación falla a medias, restaura los fondos anteriores.
 
 **Mis monitores son iguales y están a la misma altura. ¿La necesito?**
-Si también comparten escala, el modo Expandir de Windows cumple bien. Wallpaper Align brilla cuando no coinciden, y aun así te da biblioteca, rotación y mejora con IA local.
+Si también comparten escala, el modo Expandir de Windows cumple bien. Lintel brilla cuando no coinciden, y aun así te da biblioteca, rotación y mejora con IA local.
 
 ## Apoyar
 
-Wallpaper Align es gratis y seguirá siendo gratis. Si hace que tu escritorio se vea mejor, puedes [invitarle un café en Ko-fi](https://ko-fi.com/seamline). Dejar una estrella en el repositorio, compartirla con alguien que use dos pantallas o reportar un error ayuda igual.
+Lintel es gratis y seguirá siendo gratis. Si hace que tu escritorio se vea mejor, puedes [invitarle un café en Ko-fi](https://ko-fi.com/seamline). Dejar una estrella en el repositorio, compartirla con alguien que use dos pantallas o reportar un error ayuda igual.
 
 <details>
 <summary><b>Compilar desde el código</b></summary>
@@ -140,6 +140,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\package.ps1       # instal
 
 Construida junto a [Claude](https://claude.com/claude-code), la IA de Anthropic, coautora de la mayor parte del código.
 
-Modelos de IA: Nomos8kSC (CC BY 4.0), Real-ESRGAN x4plus, digital-art y upscayl-lite (BSD-3), ejecutados con [ncnn](https://github.com/Tencent/ncnn). Avisos completos en [LICENCIAS-TERCEROS.txt](LICENCIAS-TERCEROS.txt). Wallpaper Align es software libre bajo [GNU GPL v3](LICENSE): úsala, estúdiala, modifícala y compártela, siempre que lo que compartas siga siendo libre.
+Modelos de IA: Nomos8kSC (CC BY 4.0), Real-ESRGAN x4plus, digital-art y upscayl-lite (BSD-3), ejecutados con [ncnn](https://github.com/Tencent/ncnn). Avisos completos en [LICENCIAS-TERCEROS.txt](LICENCIAS-TERCEROS.txt). Lintel es software libre bajo [GNU GPL v3](LICENSE): úsala, estúdiala, modifícala y compártela, siempre que lo que compartas siga siendo libre.
 
-**Nombre y logo.** La GPL cubre el código, no el nombre. «Wallpaper Align» y su logo identifican las versiones oficiales de este repositorio; la licencia no da derechos sobre ellos (GPL v3, sección 7(e)). Los forks son bienvenidos bajo la GPL, con nombre y logo propios, y deben indicar que son versiones modificadas (sección 7(c)).
+**Nombre y logo.** La GPL cubre el código, no el nombre. «Lintel», «Wallpaper Align» y su logo identifican las versiones oficiales de este repositorio; la licencia no da derechos sobre ellos (GPL v3, sección 7(e)). Los forks son bienvenidos bajo la GPL, con nombre y logo propios, y deben indicar que son versiones modificadas (sección 7(c)).

@@ -398,7 +398,7 @@ async fn export(screens: Vec<Monitor>, job: Job) -> Res<Option<String>> {
         if job.target < 0 {
             "Extendido"
         } else {
-            "Wallpaper Align"
+            "Lintel"
         }
     );
     let Some(mut out) = rfd::FileDialog::new()
@@ -430,9 +430,7 @@ async fn export(screens: Vec<Monitor>, job: Job) -> Res<Option<String>> {
 async fn apply(screens: Vec<Monitor>, job: Job) -> Res<()> {
     let actual = monitors()?;
     if actual != screens {
-        return Err(
-            "Cambió la disposición de las pantallas. Vuelve a abrir Wallpaper Align.".into(),
-        );
+        return Err("Cambió la disposición de las pantallas. Vuelve a abrir Lintel.".into());
     }
     let src = source(&job.file)?;
     let mut entries = vec![];
@@ -772,7 +770,7 @@ fn main() {
         .setup(move |app| {
             tauri::tray::TrayIconBuilder::new()
                 .icon(app.default_window_icon().unwrap().clone())
-                .tooltip("Wallpaper Align")
+                .tooltip("Lintel: Wallpaper Align")
                 .on_tray_icon_event(|tray, event| {
                     if let tauri::tray::TrayIconEvent::Click {
                         button_state: tauri::tray::MouseButtonState::Up,

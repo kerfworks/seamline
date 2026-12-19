@@ -1,7 +1,7 @@
 {
-  "title": "Wallpaper Align",
+  "title": "Lintel: Wallpaper Align",
   "shortDescription": "One wallpaper across monitors of different sizes and heights, lined up at the seam.",
-  "description": "Windows' Span mode lays one picture over the pixel grid of your desktop. When your monitors have different sizes, resolutions or scaling, or sit at different heights, the image jumps at the seam: lines break and objects change size from one screen to the next.\n\nWallpaper Align places the picture in real-world space instead. Tell it once how your screens sit on the desk, and every wallpaper lines up straight across.\n\nCalibrate each display with its height offset and bezel gap, and match brightness, saturation, warmth and tint so both panels look alike. Span one image across every monitor or give each its own. Small images can be enlarged with local AI that runs on your graphics card, offline. Keep a library of favorites, rotate them by interval or by day and night, and start with Windows in the tray.\n\nNo account, no ads, no telemetry: everything runs on your PC.\n\nWallpaper Align is free and open-source software (GPL-3.0). A free edition is available on GitHub; buying it here gets you one-click installation and automatic updates through the Microsoft Store, and supports its development.",
+  "description": "Windows' Span mode lays one picture over the pixel grid of your desktop. When your monitors have different sizes, resolutions or scaling, or sit at different heights, the image jumps at the seam: lines break and objects change size from one screen to the next.\n\nLintel places the picture in real-world space instead. Tell it once how your screens sit on the desk, and every wallpaper lines up straight across.\n\nCalibrate each display with its height offset and bezel gap, and match brightness, saturation, warmth and tint so both panels look alike. Span one image across every monitor or give each its own. Small images can be enlarged with local AI that runs on your graphics card, offline. Keep a library of favorites, rotate them by interval or by day and night, and start with Windows in the tray.\n\nNo account, no ads, no telemetry: everything runs on your PC.\n\nLintel is free and open-source software (GPL-3.0). A free edition is available on GitHub; buying it here gets you one-click installation and automatic updates through the Microsoft Store, and supports its development.",
   "features": [
     "One continuous wallpaper across monitors of different sizes, resolutions and heights",
     "Calibration that sticks: height offset and bezel gap per display",
@@ -14,5 +14,13 @@
     "13 languages",
     "No account, no ads, no telemetry"
   ],
-  "keywords": ["wallpaper", "multi monitor", "dual monitor", "span wallpaper", "desktop background", "ultrawide", "AI upscale"]
+  "keywords": [
+    "wallpaper",
+    "multi monitor",
+    "dual monitor",
+    "span wallpaper",
+    "desktop background",
+    "ultrawide",
+    "AI upscale"
+  ]
 }

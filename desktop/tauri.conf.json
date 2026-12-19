@@ -10,7 +10,7 @@
     "withGlobalTauri": true,
     "windows": [
       {
-        "title": "Wallpaper Align",
+        "title": "Lintel: Wallpaper Align",
         "width": 1440,
         "height": 870,
         "minWidth": 1040,

@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="store/logo.svg" width="88" alt="Wallpaper Align logo">
+  <img src="store/logo.svg" width="88" alt="Lintel logo">
 </p>
 
-<h1 align="center">Wallpaper Align</h1>
+<h1 align="center">Lintel: Wallpaper Align</h1>
 
 <p align="center">
   <b>One wallpaper across all your monitors, lined up even when they don't match.</b><br>
@@ -34,30 +34,30 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.jpg?v=2" alt="One wallpaper spanning two monitors of different size and height">
+  <img src="docs/images/hero.jpg?v=3" alt="One wallpaper spanning two monitors of different size and height">
 </p>
 
-## Why Wallpaper Align
+## Why Lintel
 
 Windows' **Span** mode lays one picture over the pixel grid of your desktop. If your monitors have different sizes, resolutions, scaling or sit at different heights, the image jumps at the seam: lines break, objects change size from one screen to the next.
 
-Wallpaper Align places the picture in **real-world space** instead. Tell it how your screens sit on the desk once, and every wallpaper lines up.
+Lintel places the picture in **real-world space** instead. Tell it how your screens sit on the desk once, and every wallpaper lines up.
 
 <table>
   <tr>
     <td width="50%"><img src="docs/images/windows-span.jpg" alt="Windows Span: the bridge breaks at the seam"></td>
-    <td width="50%"><img src="docs/images/wallpaper-align-span.jpg" alt="Wallpaper Align: the bridge continues across both screens"></td>
+    <td width="50%"><img src="docs/images/wallpaper-align-span.jpg?v=3" alt="Lintel: the bridge continues across both screens"></td>
   </tr>
   <tr>
     <td align="center">Windows "Span"</td>
-    <td align="center">Wallpaper Align</td>
+    <td align="center">Lintel</td>
   </tr>
 </table>
 
 ## Features
 
 <p align="center">
-  <img src="docs/images/app-studio.jpg?v=2" alt="Wallpaper Align's studio: one image spanning a 2560×1440 and a 3840×2160 monitor at different heights">
+  <img src="docs/images/app-studio.jpg?v=3" alt="Lintel's studio: one image spanning a 2560×1440 and a 3840×2160 monitor at different heights">
 </p>
 
 - **Extended or per screen.** Span one image across every monitor, or give each one its own.
@@ -70,7 +70,7 @@ Wallpaper Align places the picture in **real-world space** instead. Tell it how 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/app-calibrate.jpg?v=2" alt="Calibrate displays: height, bezel and color per monitor"></td>
+    <td width="50%"><img src="docs/images/app-calibrate.jpg?v=3" alt="Calibrate displays: height, bezel and color per monitor"></td>
     <td width="50%"><img src="docs/images/enhance.jpg" alt="Standard upscale next to the Nomos8kSC enhance"></td>
   </tr>
   <tr>
@@ -89,7 +89,7 @@ Version **3.0.0-beta.1** for Windows 10 and 11 (64-bit). This is a beta: every f
 
 | Package | Best for | Size |
 |---|---|---|
-| [**Installer** · WallpaperAlign-3.0.0-beta.1-Setup.exe](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/WallpaperAlign-3.0.0-beta.1-Setup.exe) | Installs for your user, no admin rights. Adds a Start menu entry and keeps your library in `Pictures\Wallpaper Align`. | 102 MB |
+| [**Installer** · WallpaperAlign-3.0.0-beta.1-Setup.exe](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/WallpaperAlign-3.0.0-beta.1-Setup.exe) | Installs for your user, no admin rights. Adds a Start menu entry and keeps your library in `Pictures\Lintel`. | 102 MB |
 | [**Portable** · WallpaperAlign-3.0.0-beta.1-portable.zip](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/WallpaperAlign-3.0.0-beta.1-portable.zip) | Unzip and run. Pictures, settings and models stay in its folder. | 109 MB |
 
 Both include the AI engine and the first-run tour. To check a download, compare it with [SHA256SUMS.txt](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-beta.1/SHA256SUMS.txt) using `Get-FileHash <file>`.
@@ -99,10 +99,10 @@ Both include the AI engine and the first-run tour. To check a download, compare 
 ## FAQ
 
 **Does it need an account or internet?**
-No. Wallpaper Align works offline and has no accounts, ads or tracking. The only connection it makes is the update check: once at launch and once a day it reads a small `latest.json` from this repository's releases, sending nothing about you or your PC. You can turn it off in Settings → Check for updates.
+No. Lintel works offline and has no accounts, ads or tracking. The only connection it makes is the update check: once at launch and once a day it reads a small `latest.json` from this repository's releases, sending nothing about you or your PC. You can turn it off in Settings → Check for updates.
 
 **How do updates work?**
-The installed version updates itself: when a new version is out, Wallpaper Align offers it, downloads it, checks its signature and restarts. The portable version only tells you there is a new one and opens the download page. Copy the new files over your folder; your `Fondos` and `ajustes.json` stay.
+The installed version updates itself: when a new version is out, Lintel offers it, downloads it, checks its signature and restarts. The portable version only tells you there is a new one and opens the download page. Copy the new files over your folder; your `Fondos` and `ajustes.json` stay.
 
 **Are my pictures uploaded for the AI enhance?**
 No. The models run on your own PC. Nothing leaves your computer.
@@ -111,11 +111,11 @@ No. The models run on your own PC. Nothing leaves your computer.
 It only sets the wallpaper through the Windows wallpaper API. If applying fails halfway, it restores the previous wallpapers.
 
 **My monitors are side by side at the same height. Do I need it?**
-If they also share size and scaling, Windows' Span works fine. Wallpaper Align shines when they don't, and still gives you the library, rotation and AI enhance.
+If they also share size and scaling, Windows' Span works fine. Lintel shines when they don't, and still gives you the library, rotation and AI enhance.
 
 ## Support
 
-Wallpaper Align is free and will stay free. If it makes your desk look better, you can [buy it a coffee on Ko-fi](https://ko-fi.com/seamline). Starring the repo, sharing it with someone who has two screens, or reporting a bug helps just as much.
+Lintel is free and will stay free. If it makes your desk look better, you can [buy it a coffee on Ko-fi](https://ko-fi.com/seamline). Starring the repo, sharing it with someone who has two screens, or reporting a bug helps just as much.
 
 <details>
 <summary><b>Build from source</b></summary>
@@ -139,6 +139,6 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\package.ps1       # instal
 
 Built together with [Claude](https://claude.com/claude-code), Anthropic's AI, which co-authored most of the code.
 
-AI models: Nomos8kSC (CC BY 4.0), Real-ESRGAN x4plus, digital-art and upscayl-lite (BSD-3), run with [ncnn](https://github.com/Tencent/ncnn). Full notices in [LICENCIAS-TERCEROS.txt](LICENCIAS-TERCEROS.txt). Wallpaper Align itself is free software under the [GNU GPL v3](LICENSE): use it, study it, change it and share it, as long as what you share stays open too.
+AI models: Nomos8kSC (CC BY 4.0), Real-ESRGAN x4plus, digital-art and upscayl-lite (BSD-3), run with [ncnn](https://github.com/Tencent/ncnn). Full notices in [LICENCIAS-TERCEROS.txt](LICENCIAS-TERCEROS.txt). Lintel itself is free software under the [GNU GPL v3](LICENSE): use it, study it, change it and share it, as long as what you share stays open too.
 
-**Name and logo.** The GPL covers the code, not the name. "Wallpaper Align" and its logo identify the official releases from this repository; the license grants no rights to them (GPL v3, section 7(e)). Forks are welcome under the GPL, with their own name and logo, and must say they are modified versions (section 7(c)).
+**Name and logo.** The GPL covers the code, not the name. "Lintel", "Wallpaper Align" and its logo identify the official releases from this repository; the license grants no rights to them (GPL v3, section 7(e)). Forks are welcome under the GPL, with their own name and logo, and must say they are modified versions (section 7(c)).

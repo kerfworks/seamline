@@ -1,7 +1,7 @@
 {
-  "title": "Wallpaper Align",
+  "title": "Lintel : Wallpaper Align",
   "shortDescription": "Un seul fond d’écran sur des écrans de tailles et de hauteurs différentes, bien aligné au raccord.",
-  "description": "Le mode Étendre de Windows étale une seule image sur la grille de pixels de votre bureau. Quand vos écrans ont des tailles, des résolutions ou une mise à l’échelle différentes, ou qu’ils sont placés à des hauteurs différentes, l’image fait un saut au raccord : les lignes se brisent et les objets changent de taille d’un écran à l’autre.\n\nWallpaper Align place l’image dans l’espace réel. Indiquez une fois comment vos écrans sont disposés sur le bureau, et chaque fond d’écran se raccorde parfaitement.\n\nCalibrez chaque écran avec son décalage de hauteur et sa bordure, puis accordez luminosité, saturation, chaleur et teinte pour que les deux écrans aient le même rendu. Étendez une image sur tous les écrans ou donnez-en une à chacun. Les petites images peuvent être agrandies par une IA locale qui s’exécute sur votre carte graphique, hors ligne. Gardez une bibliothèque de favoris, faites-les tourner par intervalle ou selon le jour et la nuit, et démarrez avec Windows dans la zone de notification.\n\nPas de compte, pas de publicité, pas de télémétrie : tout s’exécute sur votre PC.\n\nWallpaper Align est un logiciel libre et open source (GPL-3.0). Une édition gratuite est disponible sur GitHub ; l’acheter ici vous donne l’installation en un clic et les mises à jour automatiques via le Microsoft Store, et soutient son développement.",
+  "description": "Le mode Étendre de Windows étale une seule image sur la grille de pixels de votre bureau. Quand vos écrans ont des tailles, des résolutions ou une mise à l’échelle différentes, ou qu’ils sont placés à des hauteurs différentes, l’image fait un saut au raccord : les lignes se brisent et les objets changent de taille d’un écran à l’autre.\n\nLintel place l’image dans l’espace réel. Indiquez une fois comment vos écrans sont disposés sur le bureau, et chaque fond d’écran se raccorde parfaitement.\n\nCalibrez chaque écran avec son décalage de hauteur et sa bordure, puis accordez luminosité, saturation, chaleur et teinte pour que les deux écrans aient le même rendu. Étendez une image sur tous les écrans ou donnez-en une à chacun. Les petites images peuvent être agrandies par une IA locale qui s’exécute sur votre carte graphique, hors ligne. Gardez une bibliothèque de favoris, faites-les tourner par intervalle ou selon le jour et la nuit, et démarrez avec Windows dans la zone de notification.\n\nPas de compte, pas de publicité, pas de télémétrie : tout s’exécute sur votre PC.\n\nLintel est un logiciel libre et open source (GPL-3.0). Une édition gratuite est disponible sur GitHub ; l’acheter ici vous donne l’installation en un clic et les mises à jour automatiques via le Microsoft Store, et soutient son développement.",
   "features": [
     "Un fond d’écran continu sur des écrans de tailles, de résolutions et de hauteurs différentes",
     "Un calibrage qui reste : décalage de hauteur et bordure pour chaque écran",
@@ -14,5 +14,13 @@
     "13 langues",
     "Pas de compte, pas de publicité, pas de télémétrie"
   ],
-  "keywords": ["fond d’écran", "multi-écrans", "double écran", "fond d’écran étendu", "arrière-plan bureau", "ultrawide", "agrandir image IA"]
+  "keywords": [
+    "fond d’écran",
+    "multi-écrans",
+    "double écran",
+    "fond d’écran étendu",
+    "arrière-plan bureau",
+    "ultrawide",
+    "agrandir image IA"
+  ]
 }
