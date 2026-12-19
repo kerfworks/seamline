@@ -1,0 +1,18 @@
+{
+  "title": "Wallpaper Align",
+  "shortDescription": "Um só papel de parede em monitores de tamanhos e alturas diferentes, alinhado na emenda.",
+  "description": "O modo Estender do Windows coloca uma imagem sobre a grade de pixels da sua área de trabalho. Quando seus monitores têm tamanhos, resoluções ou escalas diferentes, ou ficam em alturas diferentes, a imagem dá um salto na emenda: as linhas se quebram e os objetos mudam de tamanho de uma tela para a outra.\n\nO Wallpaper Align posiciona a imagem no espaço real. Diga uma vez como suas telas estão sobre a mesa, e todo papel de parede fica alinhado de ponta a ponta.\n\nCalibre cada tela com o deslocamento de altura e a moldura, e iguale brilho, saturação, temperatura e matiz para que os dois painéis fiquem parecidos. Estenda uma imagem por todos os monitores ou dê uma a cada um. Imagens pequenas podem ser ampliadas com IA local, que roda na sua placa de vídeo, sem internet. Mantenha uma biblioteca de favoritos, alterne-os por intervalo ou por dia e noite, e inicie com o Windows na bandeja.\n\nSem conta, sem anúncios, sem telemetria: tudo roda no seu PC.\n\nO Wallpaper Align é um software livre e de código aberto (GPL-3.0). Uma edição gratuita está disponível no GitHub; comprá-lo aqui dá a você instalação com um clique e atualizações automáticas pela Microsoft Store, e apoia o desenvolvimento.",
+  "features": [
+    "Um papel de parede contínuo em monitores de tamanhos, resoluções e alturas diferentes",
+    "Calibração que se mantém: deslocamento de altura e moldura por tela",
+    "Brilho, saturação, temperatura e matiz por tela para que todos os painéis combinem",
+    "Estenda uma imagem ou defina um papel de parede diferente em cada tela",
+    "Aprimoramento com IA local, com quatro modelos gratuitos, na sua GPU e sem internet",
+    "Favoritos e rotação por intervalo ou por dia e noite",
+    "Salve o resultado exato em PNG sem mexer na sua área de trabalho",
+    "12 papéis de parede incluídos e 10 temas de cores",
+    "13 idiomas",
+    "Sem conta, sem anúncios, sem telemetria"
+  ],
+  "keywords": ["papel de parede", "vários monitores", "dois monitores", "papel de parede estendido", "plano de fundo", "ultrawide", "ampliar imagem com IA"]
+}

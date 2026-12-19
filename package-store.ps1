@@ -1,8 +1,8 @@
 # Genera el paquete MSIX de Wallpaper Align para Microsoft Store en paquetes-store\.
 # Ejemplo de prueba: .\package-store.ps1
-# Ejemplo Partner Center: .\package-store.ps1 -Version 3.0.7.0 -PackageName "<Identity.Name>" -Publisher "<Identity.Publisher>" -PublisherDisplayName "<DisplayName>"
+# Ejemplo Partner Center: .\package-store.ps1 -PackageName "<Identity.Name>" -Publisher "<Identity.Publisher>" -PublisherDisplayName "<DisplayName>"
 param(
-    [string]$Version = '3.0.7.0',
+    [string]$Version = '',
     [string]$PackageName = 'WallpaperAlign.TestPreview',
     [string]$Publisher = 'CN=WallpaperAlignTest',
     [string]$PublisherDisplayName = 'Wallpaper Align',
@@ -13,6 +13,16 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+# Sin -Version, sale de tauri.conf.json. La Store pide cuatro números que siempre suban y el último en 0:
+# alpha.N -> 3.0.N.0, beta.N -> 3.0.(100+N).0, rc.N -> 3.0.(200+N).0, estable 3.0.0 -> 3.0.300.0.
+if (-not $Version) {
+    $semver = (Get-Content "$PSScriptRoot\desktop\tauri.conf.json" -Raw | ConvertFrom-Json).version
+    if ($semver -notmatch '^(\d+)\.(\d+)\.(\d+)(?:-(alpha|beta|rc)\.(\d+))?$') { throw "Version de Tauri sin traduccion a la Store: $semver" }
+    if ([int]$Matches[3] -ne 0) { throw "Parche $semver sin traduccion a la Store: definir la regla antes de publicarlo." }
+    $build = switch ($Matches[4]) { 'alpha' { [int]$Matches[5] } 'beta' { 100 + [int]$Matches[5] } 'rc' { 200 + [int]$Matches[5] } default { 300 } }
+    $Version = "$($Matches[1]).$($Matches[2]).$build.0"
+    "Version Store: $semver -> $Version"
+}
 if ($Version -notmatch '^\d+\.\d+\.\d+\.\d+$') {
     throw "Version invalida '$Version'. Debe tener 4 bloques numericos (ej. 3.0.7.0)."
 }

@@ -21,6 +21,12 @@
     <Resource Language="ru-ru" />
     <Resource Language="zh-cn" />
     <Resource Language="hi-in" />
+    <Resource Language="bn-bd" />
+    <Resource Language="fr-fr" />
+    <Resource Language="it-it" />
+    <Resource Language="pl-pl" />
+    <Resource Language="ja-jp" />
+    <Resource Language="ko-kr" />
   </Resources>
   <Applications>
     <Application Id="WallpaperAlign" Executable="WallpaperAlign.exe" EntryPoint="Windows.FullTrustApplication">

@@ -1,0 +1,18 @@
+{
+  "title": "Wallpaper Align",
+  "shortDescription": "Ein Hintergrundbild über Monitore unterschiedlicher Größe und Höhe, nahtlos ausgerichtet.",
+  "description": "Der Windows-Modus „Überspannen“ legt ein Bild über das Pixelraster deines Desktops. Wenn deine Monitore unterschiedliche Größen, Auflösungen oder Skalierungen haben oder auf verschiedener Höhe stehen, springt das Bild an der Naht: Linien brechen ab und Objekte wechseln von einem Bildschirm zum nächsten die Größe.\n\nWallpaper Align platziert das Bild stattdessen im realen Raum. Sag einmal, wie deine Bildschirme auf dem Schreibtisch stehen, und jeder Hintergrund läuft sauber ausgerichtet durch.\n\nKalibriere jedes Display mit Höhenversatz und Rahmenabstand und gleiche Helligkeit, Sättigung, Temperatur und Farbton an, damit beide Panels gleich aussehen. Spanne ein Bild über alle Monitore oder gib jedem sein eigenes. Kleine Bilder lassen sich mit lokaler KI vergrößern, die auf deiner Grafikkarte läuft, offline. Pflege eine Bibliothek mit Favoriten, wechsle sie nach Intervall oder nach Tag und Nacht und starte mit Windows im Infobereich.\n\nKein Konto, keine Werbung, keine Telemetrie: Alles läuft auf deinem PC.\n\nWallpaper Align ist freie Open-Source-Software (GPL-3.0). Eine kostenlose Edition gibt es auf GitHub; wenn du sie hier kaufst, erhältst du die Installation mit einem Klick und automatische Updates über den Microsoft Store und unterstützt die Entwicklung.",
+  "features": [
+    "Ein durchgehender Hintergrund über Monitore mit unterschiedlicher Größe, Auflösung und Höhe",
+    "Kalibrierung, die bleibt: Höhenversatz und Rahmenabstand pro Display",
+    "Helligkeit, Sättigung, Temperatur und Farbton pro Display, damit alle Panels zusammenpassen",
+    "Ein Bild überspannen oder auf jedem Bildschirm einen eigenen Hintergrund festlegen",
+    "Lokale KI-Verbesserung mit vier kostenlosen Modellen, auf deiner GPU und offline",
+    "Favoriten und Rotation nach Intervall oder nach Tag und Nacht",
+    "Das exakte Ergebnis als PNG speichern, ohne deinen Desktop zu ändern",
+    "12 Hintergründe enthalten und 10 Farbdesigns",
+    "13 Sprachen",
+    "Kein Konto, keine Werbung, keine Telemetrie"
+  ],
+  "keywords": ["Hintergrundbild", "Mehrere Monitore", "Dual Monitor", "Hintergrund überspannen", "Desktophintergrund", "Ultrawide", "KI hochskalieren"]
+}

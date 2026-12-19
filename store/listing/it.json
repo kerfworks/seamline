@@ -1,0 +1,18 @@
+{
+  "title": "Wallpaper Align",
+  "shortDescription": "Un solo sfondo su monitor di dimensioni e altezze diverse, allineato al punto di unione.",
+  "description": "La modalità Span di Windows distende un’immagine sulla griglia di pixel del tuo desktop. Quando i monitor hanno dimensioni, risoluzioni o scalature diverse, oppure sono ad altezze diverse, l’immagine salta nel punto di unione: le linee si spezzano e gli oggetti cambiano dimensione da uno schermo all’altro.\n\nWallpaper Align colloca invece l’immagine nello spazio reale. Indica una sola volta come sono disposti i tuoi schermi sulla scrivania e ogni sfondo si allinea da un lato all’altro.\n\nCalibra ogni schermo con il suo scostamento di altezza e la cornice, e uniforma luminosità, saturazione, temperatura e tinta perché i due pannelli abbiano lo stesso aspetto. Estendi un’immagine su tutti i monitor oppure assegna a ciascuno la sua. Le immagini piccole possono essere ingrandite con un’IA locale che gira sulla tua scheda grafica, offline. Tieni una libreria di preferiti, falli ruotare a intervalli o secondo giorno e notte e avvia l’app con Windows nell’area di notifica.\n\nNiente account, niente pubblicità, niente telemetria: tutto gira sul tuo PC.\n\nWallpaper Align è software libero e open source (GPL-3.0). Un’edizione gratuita è disponibile su GitHub; acquistandolo qui ottieni l’installazione con un clic e gli aggiornamenti automatici tramite il Microsoft Store, e sostieni lo sviluppo.",
+  "features": [
+    "Uno sfondo continuo su monitor di dimensioni, risoluzioni e altezze diverse",
+    "Una calibrazione che resta: scostamento di altezza e cornice per ogni schermo",
+    "Luminosità, saturazione, temperatura e tinta per schermo, così tutti i pannelli coincidono",
+    "Estendi un’immagine o imposta uno sfondo diverso su ogni schermo",
+    "Miglioramento con IA locale, con quattro modelli gratuiti, sulla tua GPU e offline",
+    "Preferiti e rotazione a intervalli o secondo giorno e notte",
+    "Salva il risultato esatto in PNG senza toccare il desktop",
+    "12 sfondi inclusi e 10 temi di colore",
+    "13 lingue",
+    "Niente account, niente pubblicità, niente telemetria"
+  ],
+  "keywords": ["sfondo", "più monitor", "doppio monitor", "sfondo esteso", "sfondo desktop", "ultrawide", "ingrandire immagini IA"]
+}
