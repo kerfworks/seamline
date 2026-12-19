@@ -47,7 +47,7 @@ function modelPop(){
  const r=$('modelInfo').getBoundingClientRect(),w=Math.min(340,innerWidth-24);
  pop.style.top=r.bottom+8+'px';pop.style.left=Math.max(12,Math.min(r.right-w,innerWidth-w-12))+'px';
 }
-const languageNames=[['es','Español'],['en','English'],['pt','Português (Brasil)'],['de','Deutsch'],['ru','Русский'],['zh','简体中文'],['hi','हिन्दी']];
+const languageNames=[['es','Español'],['en','English'],['pt','Português (Brasil)'],['de','Deutsch'],['ru','Русский'],['zh','简体中文'],['hi','हिन्दी'],['bn','বাংলা']];
 function select(options,value,onchange){
  const s=el('select');for(const [id,label] of options)s.add(new Option(label,id));
  s.value=value;s.onchange=()=>onchange(s.value);return s;
