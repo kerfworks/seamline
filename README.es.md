@@ -66,7 +66,7 @@ Wallpaper Align ubica la imagen en **espacio físico real**. Indícale una sola 
 - **Biblioteca y rotación.** Favoritos, rotación por intervalo o por día y noche, e inicio con Windows en la bandeja del sistema.
 - **Exportar como PNG.** Guarda el resultado exacto sin modificar tu escritorio actual.
 - **12 fondos incluidos**, creados para lucir una unión continua.
-- **Siete idiomas:** Español, English, Português, Deutsch, Русский, 简体中文 e हिन्दी, elegidos en el instalador (o al abrir la versión portable por primera vez).
+- **Ocho idiomas:** Español, English, Português, Deutsch, Русский, 简体中文, हिन्दी y বাংলা. Los siete primeros se eligen en el instalador (o al abrir la versión portable por primera vez); los ocho, en Ajustes.
 
 <table>
   <tr>

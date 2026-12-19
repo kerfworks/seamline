@@ -4,7 +4,7 @@ Thank you for helping make Wallpaper Align better. Whether you want to translate
 
 ## Ways to help
 
-1. **Add or improve a translation** — Wallpaper Align currently ships in 7 languages (`es`, `en`, `pt`, `de`, `ru`, `zh`, `hi`).
+1. **Add or improve a translation** — Wallpaper Align currently ships in 8 languages (`es`, `en`, `pt`, `de`, `ru`, `zh`, `hi`, `bn`).
 2. **Test on different hardware** — Clean Windows 10 or 11 installs, AMD or Intel Vulkan GPUs, 3+ monitor desks, mixed portrait/landscape layouts, and sleep/resume cycles.
 3. **Report bugs** — Use the [bug report form](.github/ISSUE_TEMPLATE/bug_report.yml) and include your monitor resolutions, DPI scaling, and physical layout.
 4. **Submit code PRs** — Small, focused changes are easiest to review and merge.
