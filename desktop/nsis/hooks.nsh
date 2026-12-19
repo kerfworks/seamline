@@ -42,6 +42,16 @@
     StrCpy $R0 "zh"
   ${ElseIf} $LANGUAGE == ${LANG_HINDI}
     StrCpy $R0 "hi"
+  ${ElseIf} $LANGUAGE == ${LANG_FRENCH}
+    StrCpy $R0 "fr"
+  ${ElseIf} $LANGUAGE == ${LANG_ITALIAN}
+    StrCpy $R0 "it"
+  ${ElseIf} $LANGUAGE == ${LANG_POLISH}
+    StrCpy $R0 "pl"
+  ${ElseIf} $LANGUAGE == ${LANG_JAPANESE}
+    StrCpy $R0 "ja"
+  ${ElseIf} $LANGUAGE == ${LANG_KOREAN}
+    StrCpy $R0 "ko"
   ${EndIf}
   ; Solo en la primera instalación: las actualizaciones no deben acumular líneas.
   ${IfNot} ${FileExists} "$LOCALAPPDATA\dev.seamline.desktop\ajustes.json"

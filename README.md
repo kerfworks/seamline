@@ -66,7 +66,7 @@ Wallpaper Align places the picture in **real-world space** instead. Tell it how 
 - **Library and rotation.** Favorites, rotation by interval or by day and night, start with Windows in the tray.
 - **Save as PNG.** Export the exact result without touching your desktop.
 - **12 wallpapers included**, made to show off a continuous seam.
-- **Eight languages:** English, Español, Português, Deutsch, Русский, 简体中文, हिन्दी and বাংলা. The first seven can be chosen in the installer (or on first launch of the portable build); all eight in Settings.
+- **Thirteen languages:** English, Español, Português, Deutsch, Français, Italiano, Polski, Русский, 简体中文, 日本語, 한국어, हिन्दी and বাংলা. Chosen in the installer (or on first launch of the portable build) and changeable in Settings; Bengali only in Settings.
 
 <table>
   <tr>

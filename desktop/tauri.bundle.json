@@ -27,7 +27,12 @@
           "German",
           "Russian",
           "SimpChinese",
-          "Hindi"
+          "Hindi",
+          "French",
+          "Italian",
+          "Polish",
+          "Japanese",
+          "Korean"
         ],
         "displayLanguageSelector": true,
         "customLanguageFiles": {
