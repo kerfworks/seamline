@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.jpg" alt="Un fondo continuo cruzando dos monitores de distinto tamaño y altura">
+  <img src="docs/images/hero.jpg?v=2" alt="Un fondo continuo cruzando dos monitores de distinto tamaño y altura">
 </p>
 
 ## Por qué Wallpaper Align
@@ -57,7 +57,7 @@ Wallpaper Align ubica la imagen en **espacio físico real**. Indícale una sola 
 ## Funciones
 
 <p align="center">
-  <img src="docs/images/app-studio.jpg" alt="Estudio de Wallpaper Align: una imagen cruzando un monitor 2560×1440 y otro 3840×2160 a distinta altura">
+  <img src="docs/images/app-studio.jpg?v=2" alt="Estudio de Wallpaper Align: una imagen cruzando un monitor 2560×1440 y otro 3840×2160 a distinta altura">
 </p>
 
 - **Extendido o por pantalla.** Cruza una imagen entre todos tus monitores o elige una distinta para cada uno.
@@ -70,7 +70,7 @@ Wallpaper Align ubica la imagen en **espacio físico real**. Indícale una sola 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/app-calibrate.jpg" alt="Calibrar pantallas: altura, marco y color por monitor"></td>
+    <td width="50%"><img src="docs/images/app-calibrate.jpg?v=2" alt="Calibrar pantallas: altura, marco y color por monitor"></td>
     <td width="50%"><img src="docs/images/enhance.jpg" alt="Ampliación estándar frente a la mejora con Nomos8kSC"></td>
   </tr>
   <tr>

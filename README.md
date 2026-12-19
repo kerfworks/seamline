@@ -34,7 +34,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.jpg" alt="One wallpaper spanning two monitors of different size and height">
+  <img src="docs/images/hero.jpg?v=2" alt="One wallpaper spanning two monitors of different size and height">
 </p>
 
 ## Why Wallpaper Align
@@ -57,7 +57,7 @@ Wallpaper Align places the picture in **real-world space** instead. Tell it how 
 ## Features
 
 <p align="center">
-  <img src="docs/images/app-studio.jpg" alt="Wallpaper Align's studio: one image spanning a 2560×1440 and a 3840×2160 monitor at different heights">
+  <img src="docs/images/app-studio.jpg?v=2" alt="Wallpaper Align's studio: one image spanning a 2560×1440 and a 3840×2160 monitor at different heights">
 </p>
 
 - **Extended or per screen.** Span one image across every monitor, or give each one its own.
@@ -70,7 +70,7 @@ Wallpaper Align places the picture in **real-world space** instead. Tell it how 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/app-calibrate.jpg" alt="Calibrate displays: height, bezel and color per monitor"></td>
+    <td width="50%"><img src="docs/images/app-calibrate.jpg?v=2" alt="Calibrate displays: height, bezel and color per monitor"></td>
     <td width="50%"><img src="docs/images/enhance.jpg" alt="Standard upscale next to the Nomos8kSC enhance"></td>
   </tr>
   <tr>
