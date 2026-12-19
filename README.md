@@ -94,6 +94,8 @@ Version **3.0.0-alpha.11** for Windows 10 and 11 (64-bit). This is an early prev
 
 Both include the AI engine and the first-run tour. To check a download, compare it with [SHA256SUMS.txt](https://github.com/kerfworks/wallpaper-align/releases/download/v3.0.0-alpha.11/SHA256SUMS.txt) using `Get-FileHash <file>`.
 
+**Official sources only:** this GitHub repository (Releases) and [ko-fi.com/seamline](https://ko-fi.com/seamline). Releases are signed for the auto-updater and listed in `SHA256SUMS.txt`. A copy offered anywhere else, especially one that asks for payment or a sign-in, is not from this project.
+
 ## FAQ
 
 **Does it need an account or internet?**
@@ -138,3 +140,5 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\package.ps1       # instal
 Built together with [Claude](https://claude.com/claude-code), Anthropic's AI, which co-authored most of the code.
 
 AI models: Nomos8kSC (CC BY 4.0), Real-ESRGAN x4plus, digital-art and upscayl-lite (BSD-3), run with [ncnn](https://github.com/Tencent/ncnn). Full notices in [LICENCIAS-TERCEROS.txt](LICENCIAS-TERCEROS.txt). Wallpaper Align itself is free software under the [GNU GPL v3](LICENSE): use it, study it, change it and share it, as long as what you share stays open too.
+
+**Name and logo.** The GPL covers the code, not the name. "Wallpaper Align" and its logo identify the official releases from this repository; the license grants no rights to them (GPL v3, section 7(e)). Forks are welcome under the GPL, with their own name and logo, and must say they are modified versions (section 7(c)).
